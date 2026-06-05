@@ -15,4 +15,8 @@ app.listen(port, () => {
 
 
 
+app.get('/servicios', clienteController.buscar_servicio);      
+app.post('/servicios', clienteController.crear_servicio);        
+app.put('/servicios/:id', clienteController.actualizar_servicio); 
+app.delete('/servicios/:id', clienteController.eliminar_servicio); 
 
